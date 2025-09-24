@@ -1,0 +1,13 @@
+launch_status failed=1 1756956364000000000
+launch_status broken=1 1756956364000000000
+launch_status passed=55 1756956364000000000
+launch_status skipped=0 1756956364000000000
+launch_status unknown=0 1756956364000000000
+launch_time duration=161148 1756956364000000000
+launch_time min_duration=131 1756956364000000000
+launch_time max_duration=30045 1756956364000000000
+launch_time sum_duration=90126 1756956364000000000
+launch_problems product_defects=1 1756956364000000000
+launch_problems test_defects=1 1756956364000000000
+launch_retries retries=0 1756956364000000000
+launch_retries run=57 1756956364000000000

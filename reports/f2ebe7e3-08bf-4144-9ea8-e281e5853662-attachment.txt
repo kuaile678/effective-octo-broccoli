@@ -1,0 +1,5 @@
+for each--start: 打开添加项目页
+新增项目名称: 727fbca05e0147fbaace342ec
+获取页面 table 表格-项目名称列全部内容: ['727fbca05e0147fbaace342ec', '2f097e25f5e04a68830d3fe26', 'yoyo', 'b07d9050', '91d11619', '7e6b4058', 'f4856c63', '19959a4e', 'baf6629f', '6f4d86ae', 'ff5ce795', 'fefc080c00ac430bb77bd4a11', 'e317d3fd45ba4391a759c9779', 'a0f48c73b2bd4545a1467adba', '4f785735ca36469e8b4afbf9c']
+for each--end: 后置操作
+capture_screenshot:False

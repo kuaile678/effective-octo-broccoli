@@ -1,0 +1,3 @@
+for each--start: 打开添加项目页
+capture_screenshot:True
+-----------------test-results\cases-test-add-project-py-testaddproject-test-add-project-disabled-chromium-abc\test-failed-1.png
